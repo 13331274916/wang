@@ -1,0 +1,16 @@
+x=True
+y=False
+print(x)
+print(y)
+print(type(x))
+print(type(y))
+print(x+10)
+print(y+10)
+print(bool(18))
+print(bool(18.1))
+#非0即为真
+print(bool('北京欢迎你'))
+print(bool(''))
+#所有非空字符串都为true
+print(bool(False))
+print(bool(None))
